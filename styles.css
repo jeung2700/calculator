@@ -1,0 +1,35 @@
+body {
+    margin: 0;
+    margin-top: 50px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.calculatorBody {
+    display: flex;
+    margin-top: 100px;
+    background-color: rgb(70, 117, 94);
+    height: 700px;
+    width: 450px;
+    border-radius: 45px 45px 70px 70px;
+    outline: 5px solid #2A5741;
+    outline-offset: -13px;
+    flex-direction: column;
+    align-items: center;
+}
+
+.screenSection {
+    height: 15%;
+    width: 84%;
+    background-color: #AA9B7A;
+    margin-top: 40px;
+    border-radius: 10px;
+    box-shadow:
+        inset 3px 3px 6px black,
+        /* shadow bleeds inside - top left */
+        3px 3px 6px #7CAE92;
+
+}
