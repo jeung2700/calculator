@@ -1,3 +1,8 @@
+@font-face {
+  font-family: 'digital';
+  src: url('./fonts/dseg7-classic-latin-400-normal.ttf') format('truetype');
+}
+
 body {
     margin: 0;
     margin-top: 50px;
@@ -6,12 +11,14 @@ body {
     align-items: center;
     flex-direction: column;
     height: 100vh;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
 }
+
 
 .calculatorBody {
     display: flex;
     margin-top: 100px;
-    background-color: rgb(70, 117, 94);
+    background: linear-gradient(to bottom right, #57836B, #335C47);
     height: 700px;
     width: 450px;
     border-radius: 45px 45px 70px 70px;
@@ -22,14 +29,119 @@ body {
 }
 
 .screenSection {
+    box-sizing: border-box;
+    padding: 10px;
+    padding-top: 20px;
+    display: flex;
     height: 15%;
     width: 84%;
     background-color: #AA9B7A;
     margin-top: 40px;
+    justify-content: flex-end;
     border-radius: 10px;
     box-shadow:
         inset 3px 3px 6px black,
-        /* shadow bleeds inside - top left */
         3px 3px 6px #7CAE92;
+    font-family: 'digital';
+    font-size: 50px;
+}
 
+.buttonSection{
+    flex: 1;
+    display: flex;
+    box-sizing: border-box;
+    /* background-color: blue; */
+    width: 100%;
+    padding: 40px;
+    flex-direction: column;
+}
+
+
+.flatButtons{
+    display: flex;
+    /* background-color: red; */
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+    margin-bottom: 20px;
+    
+}
+
+.flatButtons>button{
+    width: 82px;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    background: linear-gradient(to bottom right, #376350, #518875);
+   box-shadow: 
+    inset 2px 2px 2px #7CAE92,  /* light top left inward */
+    4px 4px 5px #264131;  
+    color: white;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.roundButtons{
+    display: flex;
+}
+
+.numbers{
+    display: flex;
+    flex-wrap: wrap;
+    width: 274px;
+    justify-content: space-between;
+}
+
+.roundButtons button{
+    width: 82px;
+    height: 82px;
+    border-radius: 50%;
+    border: none;
+    background: linear-gradient(to bottom right, #376350, #518875);
+    box-shadow: 
+    inset 2px 2px 2px #7CAE92,  /* light top left inward */
+    4px 4px 5px #264131; 
+    color: white;
+    margin-bottom: 20px;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+#equal{
+    height: 190px;
+    border-radius: 41px;
+}
+
+#zero{
+    width: 180px;
+    border-radius: 60px;
+}
+
+.operators{
+    width: 100px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.operators>button{
+    margin-left: 15px
+}
+
+button:active {
+  transform: scale(0.95);
+  box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3); /* smaller shadow when pressed */
+}
+
+#switch{
+    background: linear-gradient(to bottom right, #FBB86D, #FF9B51);
+    color: black;
+    box-shadow: 
+    inset 2px 2px 2px #FFE0A7,  /* light top left inward */
+    4px 4px 5px #264131 
+    
+}
+
+.screenNumber{
+    font-size: 50px;
+    align-self: center;
 }

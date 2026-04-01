@@ -1,25 +1,45 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Calculator</title>
-    <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="./styles.css" />
     <script src="script.js" defer></script>
-</head>
+  </head>
 
-<body>
+  <body>
     <h1>Calculator</h1>
     <div class="calculatorBody">
-        <div class="screenSection">
-
+      <div class="screenSection"><span class="screenNumber">0123</span></div>
+      <div class="buttonSection">
+        <div class="flatButtons">
+          <button id="switch">ON / AC</button>
+          <button id="backspace">⌫</button>
+          <button id="divide">÷</button>
+          <button id="multiply">x</button>
         </div>
-        <div class="buttonSection">
-
+        <div class="roundButtons">
+          <div class="numbers">
+            <button>7</button>
+            <button>8</button>
+            <button>9</button>
+            <button>4</button>
+            <button>5</button>
+            <button>6</button>
+            <button>1</button>
+            <button>2</button>
+            <button>3</button>
+            <button id="zero">0</button>
+            <button id="decimal">.</button>
+          </div>
+          <div class="operators">
+            <button id="subtract">-</button>
+            <button id="addition">+</button>
+            <button id="equal">=</button>
+          </div>
         </div>
+      </div>
     </div>
-</body>
-
-
+  </body>
 </html>
