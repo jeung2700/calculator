@@ -11,13 +11,13 @@
   <body>
     <h1>Calculator</h1>
     <div class="calculatorBody">
-      <div class="screenSection"><span class="screenNumber">0123</span></div>
+      <div class="screenSection"><span class="screenNumber"></span></div>
       <div class="buttonSection">
         <div class="flatButtons">
           <button id="switch">ON / AC</button>
           <button id="backspace">⌫</button>
-          <button id="divide">÷</button>
-          <button id="multiply">x</button>
+          <button id="divide" class="operator">÷</button>
+          <button id="multiply" class="operator">x</button>
         </div>
         <div class="roundButtons">
           <div class="numbers">
@@ -33,9 +33,9 @@
             <button id="zero">0</button>
             <button id="decimal">.</button>
           </div>
-          <div class="operators">
-            <button id="subtract">-</button>
-            <button id="addition">+</button>
+          <div class="operatorSection">
+            <button id="subtract" class="operator">-</button>
+            <button id="addition" class="operator">+</button>
             <button id="equal">=</button>
           </div>
         </div>
